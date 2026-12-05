@@ -35,7 +35,7 @@ Official municipal inspection reports (FSSAI/GHMC) frequently cite critical viol
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 18.18+ or 20+
+- Node.js 24.x (`v24.22.1+` recommended)
 - A free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster
 - A free [Groq Cloud](https://console.groq.com/) API Key
 
